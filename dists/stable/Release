@@ -1,0 +1,11 @@
+Origin: Mako
+Label: Mako
+Suite: stable
+Codename: stable
+Architectures: amd64
+Components: main
+Description: Mako file manager
+Date: Tue, 08 Dec 2026 20:48:57 +0000
+SHA256:
+ 52234a4e87a8846c200b71b472348afd23f9328a1143cd58228ce735ebcd82ec 3138 main/binary-amd64/Packages
+ 3dd426bc99791a8e596c6ea38ab6d29297dfcbf12bb3cba58d052078dac6bfc5 1031 main/binary-amd64/Packages.gz
