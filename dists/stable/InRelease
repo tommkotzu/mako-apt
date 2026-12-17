@@ -1,0 +1,21 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Mako
+Label: Mako
+Suite: stable
+Codename: stable
+Architectures: amd64
+Components: main
+Description: Mako file manager
+Date: Thu, 17 Dec 2026 13:58:52 +0000
+SHA256:
+ 0ce764f0ae97c3f51716e29174a71f41cfc6f0ddfc9516a04f05022adff61e26 3286 main/binary-amd64/Packages
+ 383eae797f54a68c48ac2efcbb4e16dd9536a7b849d93707c0a517d3919c0984 1071 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRVQmOE7ZlTECDsUXJrQ6BE8lIItAUCayPqnAAKCRBrQ6BE8lII
+tHEaAQC+jXHRPstuO8LVdYGuQvJ6vgIQvnKIvmvDxrzi/YvDOwEA+NuLV2tWonKQ
++5bwBvGY2vYgnBXOngpBSIvMKg0jqgc=
+=OM1C
+-----END PGP SIGNATURE-----
